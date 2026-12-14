@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+}
+
+.calculator {
+    width: min(440px, 100%);
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 16px 40px rgb(15 23 42 / 10%);
+}
+
+.calculator h1 {
+    margin: 0 0 8px;
+    text-align: center;
+    font-size: 28px;
+}
+
+.calculator p {
+    margin: 0 0 18px;
+    text-align: center;
+    color: #777;
+}
+
+.calculator hr {
+    margin: 0 0 18px;
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+}
+
+.calculator h3 {
+    margin: 14px 0 8px;
+    font-size: 15px;
+}
+
+.displayscreen {
+    width: 100%;
+    min-height: 88px;
+    padding: 18px;
+    border-radius: 14px;
+    background: #f1f5f9;
+    border: none;
+    outline: none;
+    font-size: 38px;
+    font-weight: bold;
+    text-align: right;
+    color: #0f172a;
+}
+
+.seconddisplayscreen {
+    width: 100%;
+    height: 56px;
+    padding: 12px 18px;
+    border-radius: 14px;
+    background: #f1f5f9;
+    border: none;
+    outline: none;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: right;
+    color: #0f172a;
+    appearance: textfield;
+}
+
+.operators {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.operators button,
+.digits button {
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+    background: #e8eef5;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 120ms ease, transform 120ms ease;
+}
+
+.operators button:hover,
+.digits button:hover {
+    background: #d7e2ee;
+}
+
+.operators button:active,
+.digits button:active {
+    transform: scale(0.97);
+}
+
+.digits button:last-child {
+    grid-column: 2;
+}
+
+.finalbuttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.finalbuttons button {
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+    background: #1976d2;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 120ms ease, transform 120ms ease;
+}
+
+.finalbuttons button:hover {
+    background: #125eaa;
+}
+
+.finalbuttons button:active {
+    transform: scale(0.98);
+}
+
+.digits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+

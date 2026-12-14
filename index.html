@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculator</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <main class="calculator">
+            <h1>My Calculator</h1>
+            <p>Simple calculations made easy.</p>
+            <hr>
+
+            <h3>Basic Calculator</h3>
+            <input id="expression-display" class="displayscreen" type="text" inputmode="decimal" placeholder="0" aria-label="Calculation expression">
+            <br>
+
+            <h3> Results </h3>
+            <input id="result-display" class="seconddisplayscreen" type="text" readonly placeholder="0" aria-label="Calculation result">
+            <br><br>
+
+            <div class = "operators">
+                <button type="button" onclick="addOperator('+')"> + </button>
+                <button type="button" onclick="addOperator('-')"> - </button>
+                <button type="button" onclick="addOperator('/')"> / </button>
+                <button type="button" onclick="addOperator('*')"> x </button>
+            </div>
+
+            <br>
+
+            <div class = "finalbuttons">
+                <button type="button" onclick="clearDisplay()"> Clear </button>
+                <button type="button" onclick="submitCalculation()"> Submit </button>
+            </div>
+
+
+            <div class="digits">
+                <button type="button" onclick="addDigit('7')">7</button>
+                <button type="button" onclick="addDigit('8')">8</button>
+                <button type="button" onclick="addDigit('9')">9</button>
+                <button type="button" onclick="addDigit('4')">4</button>
+                <button type="button" onclick="addDigit('5')">5</button>
+                <button type="button" onclick="addDigit('6')">6</button>
+                <button type="button" onclick="addDigit('1')">1</button>
+                <button type="button" onclick="addDigit('2')">2</button>
+                <button type="button" onclick="addDigit('3')">3</button>
+                <button type="button" onclick="addDigit('0')">0</button>
+            </div>
+            <script src="calculator.js"></script>
+        </main>
+    </body>
+</html>
